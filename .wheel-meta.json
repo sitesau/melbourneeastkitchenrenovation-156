@@ -1,0 +1,22 @@
+{
+  "wheel_id": 973,
+  "structure": "umbrella",
+  "slug": "melbourneeastkitchenrenovation-156",
+  "project": "kitchen-renovations-eastern-melbourne-myths-61c636f6c542141fb5f",
+  "parent_t1_ref": "melbourneeastkitchenrenovation-015",
+  "node_role": "buffer",
+  "money_target": "melbourneeastkitchenrenovation.com.au",
+  "primary_kw": "kitchen renovations eastern melbourne myths",
+  "intended_url": "https://aumedia.neocities.org/kitchen-renovations-eastern-melbourne-myths-61c636f6c542141fb5f/",
+  "tier": "T2",
+  "writeback_nonce": "ec788f28cd039fea",
+  "links": [
+    {
+      "target_url": "https://cloudsites-hub.pages.dev/sites-01/kitchen-renovations-eastern-melbourne-melbourneeastkitchenrenovation-015/",
+      "anchor": "this overview",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "generic"
+    }
+  ]
+}
